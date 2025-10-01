@@ -1,0 +1,414 @@
+{
+  "contractName": "Seriality",
+  "abi": [
+    {
+      "inputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.0+commit.1d4f565a\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"project:/contracts/libraries/Seriality/src/Seriality.sol\":\"Seriality\"},\"evmVersion\":\"byzantium\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"project:/contracts/libraries/Seriality/src/BytesToTypes.sol\":{\"keccak256\":\"0x6c625c7cd0fb4cbe58a949be1b497cb6ddbd8b16f9e2081f9bc253851d55e964\",\"urls\":[\"bzzr://ff83e954aff9f2d54e787fdabfe81476ff060a995051df68dd9ba99ada1ce833\"]},\"project:/contracts/libraries/Seriality/src/Seriality.sol\":{\"keccak256\":\"0xc6d4442a442093dad22674f47249e2e714aefd54bfefd8b1493b1ead801b0c63\",\"urls\":[\"bzzr://2e4a1f12b0d13ee758e6151ef6d3cf1aa30ac353a23bc3ed210aa60cb189779d\"]},\"project:/contracts/libraries/Seriality/src/SizeOf.sol\":{\"keccak256\":\"0x842b2ebadff0cbafa16bb2f57f258d2cc1560fbbdf2d3bd0c5f7acd61ae51e3f\",\"urls\":[\"bzzr://864bd3acd899f2486468b8eb7ed557b9597ebeff796a529dc8deb5e73bb91d61\"]},\"project:/contracts/libraries/Seriality/src/TypesToBytes.sol\":{\"keccak256\":\"0xb66759d5a5f03af55aab1b464e12a283b34c60f2a0a27e68e3657d6c5b0bb256\",\"urls\":[\"bzzr://75baf4218b1b457756a52df270b35829f5aa24e3b9d2acd157bafdc35468379a\"]}},\"version\":1}",
+  "bytecode": "0x6080604052348015600f57600080fd5b50603580601d6000396000f3fe6080604052600080fdfea165627a7a72305820394cd2310a4571d2488c80b16d2b847ed308c56e29279863e746221197ef2ea30029",
+  "deployedBytecode": "0x6080604052600080fdfea165627a7a72305820394cd2310a4571d2488c80b16d2b847ed308c56e29279863e746221197ef2ea30029",
+  "sourceMap": "289:95:4:-;;;353:29;8:9:-1;5:2;;;30:1;27;20:12;5:2;353:29:4;289:95;;;;;;",
+  "deployedSourceMap": "289:95:4:-;;;;;",
+  "source": "pragma solidity ^0.5.0;\n\n/**\n * @title Seriality\n * @dev The Seriality contract is the main interface for serializing data using the TypeToBytes, BytesToType and SizeOf\n * @author pouladzade@gmail.com\n */\n \nimport \"./BytesToTypes.sol\";\nimport \"./TypesToBytes.sol\";\nimport \"./SizeOf.sol\";\n\ncontract Seriality is BytesToTypes, TypesToBytes, SizeOf {\n\n    constructor() public {\n\n    }\n}\n",
+  "sourcePath": "C:\\Users\\dhruv\\Downloads\\campaign\\event_management_application-main\\contracts\\libraries\\Seriality\\src\\Seriality.sol",
+  "ast": {
+    "absolutePath": "project:/contracts/libraries/Seriality/src/Seriality.sol",
+    "exportedSymbols": {
+      "Seriality": [
+        2272
+      ]
+    },
+    "id": 2273,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 2258,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "0:23:4"
+      },
+      {
+        "absolutePath": "project:/contracts/libraries/Seriality/src/BytesToTypes.sol",
+        "file": "./BytesToTypes.sol",
+        "id": 2259,
+        "nodeType": "ImportDirective",
+        "scope": 2273,
+        "sourceUnit": 2257,
+        "src": "207:28:4",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "project:/contracts/libraries/Seriality/src/TypesToBytes.sol",
+        "file": "./TypesToBytes.sol",
+        "id": 2260,
+        "nodeType": "ImportDirective",
+        "scope": 2273,
+        "sourceUnit": 2448,
+        "src": "236:28:4",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "project:/contracts/libraries/Seriality/src/SizeOf.sol",
+        "file": "./SizeOf.sol",
+        "id": 2261,
+        "nodeType": "ImportDirective",
+        "scope": 2273,
+        "sourceUnit": 2349,
+        "src": "265:22:4",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "baseContracts": [
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 2262,
+              "name": "BytesToTypes",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 2256,
+              "src": "311:12:4",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_BytesToTypes_$2256",
+                "typeString": "contract BytesToTypes"
+              }
+            },
+            "id": 2263,
+            "nodeType": "InheritanceSpecifier",
+            "src": "311:12:4"
+          },
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 2264,
+              "name": "TypesToBytes",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 2447,
+              "src": "325:12:4",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_TypesToBytes_$2447",
+                "typeString": "contract TypesToBytes"
+              }
+            },
+            "id": 2265,
+            "nodeType": "InheritanceSpecifier",
+            "src": "325:12:4"
+          },
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 2266,
+              "name": "SizeOf",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 2348,
+              "src": "339:6:4",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_SizeOf_$2348",
+                "typeString": "contract SizeOf"
+              }
+            },
+            "id": 2267,
+            "nodeType": "InheritanceSpecifier",
+            "src": "339:6:4"
+          }
+        ],
+        "contractDependencies": [
+          2256,
+          2348,
+          2447
+        ],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 2272,
+        "linearizedBaseContracts": [
+          2272,
+          2348,
+          2447,
+          2256
+        ],
+        "name": "Seriality",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 2270,
+              "nodeType": "Block",
+              "src": "374:8:4",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 2271,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 2268,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "364:2:4"
+            },
+            "returnParameters": {
+              "id": 2269,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "374:0:4"
+            },
+            "scope": 2272,
+            "src": "353:29:4",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 2273,
+        "src": "289:95:4"
+      }
+    ],
+    "src": "0:385:4"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "project:/contracts/libraries/Seriality/src/Seriality.sol",
+      "exportedSymbols": {
+        "Seriality": [
+          2272
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".0"
+          ]
+        },
+        "id": 2258,
+        "name": "PragmaDirective",
+        "src": "0:23:4"
+      },
+      {
+        "attributes": {
+          "SourceUnit": 2257,
+          "absolutePath": "project:/contracts/libraries/Seriality/src/BytesToTypes.sol",
+          "file": "./BytesToTypes.sol",
+          "scope": 2273,
+          "symbolAliases": [
+            null
+          ],
+          "unitAlias": ""
+        },
+        "id": 2259,
+        "name": "ImportDirective",
+        "src": "207:28:4"
+      },
+      {
+        "attributes": {
+          "SourceUnit": 2448,
+          "absolutePath": "project:/contracts/libraries/Seriality/src/TypesToBytes.sol",
+          "file": "./TypesToBytes.sol",
+          "scope": 2273,
+          "symbolAliases": [
+            null
+          ],
+          "unitAlias": ""
+        },
+        "id": 2260,
+        "name": "ImportDirective",
+        "src": "236:28:4"
+      },
+      {
+        "attributes": {
+          "SourceUnit": 2349,
+          "absolutePath": "project:/contracts/libraries/Seriality/src/SizeOf.sol",
+          "file": "./SizeOf.sol",
+          "scope": 2273,
+          "symbolAliases": [
+            null
+          ],
+          "unitAlias": ""
+        },
+        "id": 2261,
+        "name": "ImportDirective",
+        "src": "265:22:4"
+      },
+      {
+        "attributes": {
+          "contractDependencies": [
+            2256,
+            2348,
+            2447
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            2272,
+            2348,
+            2447,
+            2256
+          ],
+          "name": "Seriality",
+          "scope": 2273
+        },
+        "children": [
+          {
+            "attributes": {
+              "arguments": null
+            },
+            "children": [
+              {
+                "attributes": {
+                  "contractScope": null,
+                  "name": "BytesToTypes",
+                  "referencedDeclaration": 2256,
+                  "type": "contract BytesToTypes"
+                },
+                "id": 2262,
+                "name": "UserDefinedTypeName",
+                "src": "311:12:4"
+              }
+            ],
+            "id": 2263,
+            "name": "InheritanceSpecifier",
+            "src": "311:12:4"
+          },
+          {
+            "attributes": {
+              "arguments": null
+            },
+            "children": [
+              {
+                "attributes": {
+                  "contractScope": null,
+                  "name": "TypesToBytes",
+                  "referencedDeclaration": 2447,
+                  "type": "contract TypesToBytes"
+                },
+                "id": 2264,
+                "name": "UserDefinedTypeName",
+                "src": "325:12:4"
+              }
+            ],
+            "id": 2265,
+            "name": "InheritanceSpecifier",
+            "src": "325:12:4"
+          },
+          {
+            "attributes": {
+              "arguments": null
+            },
+            "children": [
+              {
+                "attributes": {
+                  "contractScope": null,
+                  "name": "SizeOf",
+                  "referencedDeclaration": 2348,
+                  "type": "contract SizeOf"
+                },
+                "id": 2266,
+                "name": "UserDefinedTypeName",
+                "src": "339:6:4"
+              }
+            ],
+            "id": 2267,
+            "name": "InheritanceSpecifier",
+            "src": "339:6:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": true,
+              "kind": "constructor",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 2272,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 2268,
+                "name": "ParameterList",
+                "src": "364:2:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 2269,
+                "name": "ParameterList",
+                "src": "374:0:4"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 2270,
+                "name": "Block",
+                "src": "374:8:4"
+              }
+            ],
+            "id": 2271,
+            "name": "FunctionDefinition",
+            "src": "353:29:4"
+          }
+        ],
+        "id": 2272,
+        "name": "ContractDefinition",
+        "src": "289:95:4"
+      }
+    ],
+    "id": 2273,
+    "name": "SourceUnit",
+    "src": "0:385:4"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.0+commit.1d4f565a.Emscripten.clang"
+  },
+  "networks": {},
+  "schemaVersion": "3.4.16",
+  "updatedAt": "2025-05-17T10:15:19.415Z",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}
